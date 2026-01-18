@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>TechSolutions</title>
+</head>
+<body>
+    <header id="Inicio">
+        <div class="brand">
+            <h1>TechSolutions</h1>
+            <p>Soluciones Tecnológicas Empresariales - Portal Corporativo</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#Horario">Horario</a></li>
+                <li><a href="videos.html">Recursos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Bienvenido a TechSolutions</h2>
+            <p>Somos una empresa líder en soluciones tecnológicas empresariales, especializada en desarrollo de software, consultoría IT y 
+                servicios de infraestructura cloud. Nuestro equipo de profesionales
+                altamente cualificados está comprometido con la excelencia y la innovación tecnológica para impulsar el crecimiento de su negocio. <br>
+                En este portal encontrará información sobre nuestros servicios, horarios de atención y recursos de formación técnica para nuestro 
+                equipo interno.
+            </p>
+        </section>
+        <section>
+            <h2>Horario de Atención al Cliente</h2>  
+            <p>Nuestro equipo de soporte técnico está disponible en los siguientes horarios para atender sus consultas y solicitudes</p> 
+            <div class="table-container">
+                <table id="Horario">
+                    <tr>
+                        <th>Dia</th>
+                        <th>Mañana</th>
+                        <th>Tarde</th>
+                        <th>Noche</th>
+                    </tr>
+                    <tr>
+                        <td>Lunes</td>
+                        <td rowspan="2">09:00 - 12:00 <br> Soporte Técnico</td>
+                        <td>14:00 - 16:00 <br> Consultoría</td>
+                        <td rowspan="3">19:00 - 21:00 <br> Soporte Urgente</td>
+                    </tr>
+                    <tr>
+                        <td>Martes</td>
+                        <td>16:00 - 18:00 <br> Desarrollo</td>
+                    </tr>
+                    <tr>
+                        <td>Miércoles</td>
+                        <td colspan="2">10:00 - 15:00 <br>Reuniones de Proyecto</td>
+                    </tr>
+                    <tr>
+                        <td>Jueves</td>
+                        <td>09:00 - 11:00 <br> Mantenimiento</td>
+                        <td colspan="2">14:00 - 20:00 <br> Soporte Extendido</td>
+
+                    </tr>
+                    <tr>
+                        <td>Viernes</td>
+                        <td colspan="3">Cerrado <br> Día administrativo</td>
+                    </tr>
+                </table>
+            </div>    
+        </section>
+        <section>
+            <h2>Últimas Noticias Tecnológicas</h2>
+            <div class="article-disposicion">
+                <article>
+                    <h4>Nueva Infraestructura Cloud</h4>
+                    <p>Hemos ampliado nuestra infraestructura cloud con nuevos servidores de alta disponibilidad para garantizar el mejor 
+                        rendimiento en nuestros servicios empresariales.
+                    </p>
+                </article>
+                <article>
+                    <h4>Certificación en Seguridad</h4>
+                    <p>TechSolutions ha obtenido la certificación ISO 27001 en gestión de seguridad de la información, reforzando nuestro 
+                        compromiso con la protección de datos.
+                    </p>
+                </article >
+                <article>
+                    <h4>Actualización de Servicios</h4>
+                    <p>Lanzamos nuevas funcionalidades en nuestra plataforma de gestión empresarial, incluyendo mejorasen análisis de datos 
+                        y automatización de procesos.
+                    </p>
+                </article>
+            </div>
+        </section>
+        <section>
+            <h2>Envíanos tus Sugerencias</h2>
+            <p class="p-formulario">Tu opinión es importante para nosotros. Comparte tus sugerencias, comentarios o ideas para mejorar nuestros servicios.</p>
+            <form action="/enviar" method="post">
+
+                <label for="nombreCompleto">Nombre Completo</label>
+                <input type="text" id="nombreCompleto" name="nombreCompleto" placeholder="Ingresa tu nombre" required>
+
+                <label for="email">correo electronico</label>
+                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+
+                <label for="Asunto">Asunto</label>
+                <input type="text" id="Asunto" name="Asunto" placeholder="Tema de tu sugerencia" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu sugerencia aquí..." required></textarea>
+                
+                <button type="submit">Enviar Sugerencia</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <section>
+            <h3>Recursos Técnicos</h3>
+            <a href="https://goo.su/gTzDuz">Documentacion CSS GRID</a>
+            <a href="https://goo.su/URluFD">Guia de flexbox</a>
+            <a href="https://goo.su/U6wc">Estandares de Accesibilidad Web</a>
+            <h3>Oficina Central</h3>
+            <p>Visítenos en nuestras instalaciones o consulte nuestra ubicación en el mapa interactivo</p>
+        </section>
+        <div  class="map-container" >
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d591.4722552619652!2d-6.541818648101452!3d37.3469158953133!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd11f1a3e56ff279%3A0xbf08815958ee0f37!2sInstituto%20de%20Educaci%C3%B3n%20Secundaria%20Ies%20Delgado%20Hern%C3%A1ndez!5e1!3m2!1ses!2ses!4v1768302296427!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </div>
+    </footer>
+</body>
+</html>
